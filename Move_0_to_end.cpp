@@ -2,13 +2,8 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-template <typename T, size_t N>
-size_t arrayLength(T (&arr)[N]) {
-    return N; // Returns the number of elements in the array
-}
-
 int optimal(int arr[], int n) {
-    int j = 0; // 'j' will track the position of the non-zero elements
+    int j = 0; // 'j' will track the position of the zero
 
     // Traverse the array
     for (int i = 0; i < n; i++) {
